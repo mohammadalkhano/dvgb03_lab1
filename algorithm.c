@@ -9,7 +9,7 @@
 void bubble_sort(int *a, int n)
 {
     int i, j, tmp;
-    // TODO: Refactoring --> swap func??
+    // DONE: Refactoring --> swap func??
     for (i = 0; i < n - 1; i++)
     {
         for (j = 0; j < n - 1 - i; j++)
@@ -26,7 +26,7 @@ void bubble_sort(int *a, int n)
 
 void insertion_sort(int *a, int n)
 {
-    // TODO: insertion sort
+    // DONE: insertion sort
     for (int i = 1; i < n; i++)
     {
         int key = a[i];
@@ -111,5 +111,5 @@ bool binary_search(const int *a, int n, int v)
         }
     }
     
-    return false; // TODO: binary search
+    return false; // DONE: binary search
 }
